@@ -1,0 +1,5 @@
+{
+  "name": "NormaLyze - AI 数据分析 Bin",
+  "description": "专业的数据分析工具，专注于正态分布分析。上传 Excel/CSV 文件，可视化分布，并生成 AI 驱动的见解。",
+  "requestFramePermissions": []
+}
